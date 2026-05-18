@@ -1,7 +1,25 @@
 # Backend - Student Management System
 
 ## Tech Stack
-Node.js, Express.js, TypeScript, MongoDB, Mongoose
+- Node.js
+- Express.js
+- TypeScript
+- MongoDB
+- Mongoose
+- bcrypt
+- CryptoJS
+
+---
+
+## Environment Variables
+
+Create a `.env` file:
+
+PORT=
+MONGODB_URL=
+FRONTEND_SECRET_KEY=
+BACKEND_SECRET_KEY=
+
 
 ---
 
@@ -9,6 +27,12 @@ Node.js, Express.js, TypeScript, MongoDB, Mongoose
 - Student CRUD APIs
 - MongoDB database integration
 - 2-level encryption system
+- Student Registration
+- Multiple Student Registration
+- Login Authentication
+- Password Hashing using bcrypt
+- Duplicate Email Validation
+- MongoDB Integration
 
 ---
 
