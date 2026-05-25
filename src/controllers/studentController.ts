@@ -58,6 +58,7 @@ export const login = async (
 
     });
 
+
     // USER NOT FOUND
     if (!user) {
 
@@ -87,8 +88,10 @@ export const login = async (
 
     // SUCCESS
     return res.status(200).json({
-      success: true,
-      message: "Login successful",
+      success   : true,
+      message   : "Login successful",
+      user      : user._id, // Send user Id to the frontend
+      userEmail : decryptBackend(user.email) // Send user Email to the frontend (only frontend encrypt remains)
     });
 
   }
